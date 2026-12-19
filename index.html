@@ -264,6 +264,7 @@ html[data-lang="ja"] .quote{max-width:20em}
       <a href="#solutions" data-view="solutions"><span class="en">Solutions</span><span class="ja" lang="ja">ソリューション</span></a>
       <a href="#professionals" data-view="professionals"><span class="en">For Professionals</span><span class="ja" lang="ja">キャリア相談</span></a>
       <a href="#tools" data-view="tools"><span class="en">Free Tools</span><span class="ja" lang="ja">無料ツール</span></a>
+      <a href="#sports" data-view="sports"><span class="en">Sports</span><span class="ja" lang="ja">スポーツ</span></a>
       <a href="#about" data-view="about"><span class="en">About</span><span class="ja" lang="ja">会社概要</span></a>
       <a href="#contact" data-view="contact"><span class="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span></a>
       <div class="lang" role="group" aria-label="Language">
@@ -707,6 +708,49 @@ html[data-lang="ja"] .quote{max-width:20em}
   </section>
 </main>
 
+<!-- ============ SPORTS ============ -->
+<main class="view" id="view-sports" hidden>
+  <section class="hero on-dark page-hero">
+    <div class="wrap"><div class="frame"><span class="mono" aria-hidden="true">T</span>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="en">Sports</span><span class="ja" lang="ja">スポーツ</span></p>
+        <h1><span class="en">English–Japanese sports interpreting and liaison</span><span class="ja" lang="ja">スポーツ分野の英日通訳・リエゾン</span></h1>
+        <p class="lead"><span class="en">Alongside recruitment, I work in football as a freelance data scout and provide English–Japanese interpreting and liaison for sports organisations.</span><span class="ja" lang="ja">採用事業に加え、サッカーのフリーランス・データスカウトとして活動するほか、スポーツ団体向けに英日通訳・リエゾンを行っています。</span></p>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div class="stack">
+        <p class="eyebrow"><span class="en">Background</span><span class="ja" lang="ja">経歴</span></p>
+        <hr class="rule">
+      </div>
+      <div class="stack">
+        <dl class="dl">
+          <div class="r"><dt><span class="en">Football data scouting</span><span class="ja" lang="ja">データスカウティング</span></dt><dd><span class="en">Freelance data scout for a global sports data company</span><span class="ja" lang="ja">グローバルなスポーツデータ企業のフリーランス・データスカウト</span></dd></div>
+          <div class="r"><dt><span class="en">Scouting assessment</span><span class="ja" lang="ja">スカウト評価</span></dt><dd><span class="en">Top 22 of more than 1,200 applicants, 360Scouting assessment</span><span class="ja" lang="ja">360Scoutingのアセスメントで1,200名以上中、上位22名</span></dd></div>
+          <div class="r"><dt><span class="en">Sports science</span><span class="ja" lang="ja">スポーツ科学</span></dt><dd><span class="en">Passed the JATI Accredited Training Instructor (JATI-ATI) examination</span><span class="ja" lang="ja">JATI認定トレーニング指導者 資格試験合格</span></dd></div>
+          <div class="r"><dt><span class="en">Languages</span><span class="ja" lang="ja">言語</span></dt><dd><span class="en">Japanese and English</span><span class="ja" lang="ja">日本語・英語</span></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="sports-contact">
+    <div class="wrap split">
+      <div class="stack">
+        <p class="eyebrow"><span class="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span></p>
+        <hr class="rule">
+      </div>
+      <div class="info-card">
+        <div class="item"><span class="k"><span class="en">Email</span><span class="ja" lang="ja">メール</span></span>
+          <p><a class="mail" id="sports-mail" href="mailto:jimmy@talsolutions.co.jp">jimmy@talsolutions.co.jp</a><button type="button" class="copy" data-copy="jimmy@talsolutions.co.jp"><span class="lbl"><span class="en">Copy</span><span class="ja" lang="ja">コピー</span></span><span class="okl"><span class="en">Copied</span><span class="ja" lang="ja">コピーしました</span></span></button></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot">
@@ -720,6 +764,7 @@ html[data-lang="ja"] .quote{max-width:20em}
           <li><a href="#solutions"><span class="en">Solutions</span><span class="ja" lang="ja">ソリューション</span></a></li>
           <li><a href="#professionals"><span class="en">For Professionals</span><span class="ja" lang="ja">キャリア相談</span></a></li>
           <li><a href="#tools"><span class="en">Free Tools</span><span class="ja" lang="ja">無料ツール</span></a></li>
+          <li><a href="#sports"><span class="en">Sports</span><span class="ja" lang="ja">スポーツ</span></a></li>
           <li><a href="#about"><span class="en">About</span><span class="ja" lang="ja">会社情報</span></a></li>
           <li><a href="#company"><span class="en">Company overview</span><span class="ja" lang="ja">会社概要</span></a></li>
           <li><a href="#contact"><span class="en">Contact</span><span class="ja" lang="ja">お問い合わせ</span></a></li>
@@ -772,13 +817,14 @@ html[data-lang="ja"] .quote{max-width:20em}
 (function(){
   /* Set this to your form backend URL (e.g. a Google Apps Script web app or Formspree) to receive messages and attachments. */
   var FORM_ENDPOINT='';
-  var ROUTES={home:1,solutions:1,professionals:1,tools:1,about:1,contact:1,privacy:1};
-  var ANCHORS={company:'about','prof-form':'professionals'};
+  var ROUTES={home:1,solutions:1,professionals:1,tools:1,sports:1,about:1,contact:1,privacy:1};
+  var ANCHORS={company:'about','prof-form':'professionals','sports-contact':'sports'};
   var TITLES={
     home:['Tal Solutions K.K. | Bilingual Technology Recruitment in Japan','株式会社Tal Solutions | 金融・テクノロジー領域のバイリンガル人材紹介'],
     solutions:['Solutions | Tal Solutions K.K.','ソリューション | 株式会社Tal Solutions'],
     professionals:['For Professionals | Tal Solutions K.K.','キャリア相談 | 株式会社Tal Solutions'],
     tools:['Free Tools | Tal Solutions K.K.','無料ツール | 株式会社Tal Solutions'],
+    sports:['Sports | Tal Solutions K.K.','スポーツ | 株式会社Tal Solutions'],
     about:['About | Tal Solutions K.K.','会社情報 | 株式会社Tal Solutions'],
     contact:['Contact | Tal Solutions K.K.','お問い合わせ | 株式会社Tal Solutions'],
     privacy:['Privacy Policy | Tal Solutions K.K.','個人情報保護方針 | 株式会社Tal Solutions']};
@@ -808,7 +854,7 @@ html[data-lang="ja"] .quote{max-width:20em}
     var cp=e.target.closest&&e.target.closest('.copy');
     if(cp){var txt=cp.getAttribute('data-copy');
       var done=function(){cp.classList.add('ok');setTimeout(function(){cp.classList.remove('ok')},1800)};
-      var sel=function(){var r=document.createRange();r.selectNodeContents(document.getElementById('mail-text'));var g=window.getSelection();g.removeAllRanges();g.addRange(r)};
+      var sel=function(){var r=document.createRange();r.selectNodeContents(cp.previousElementSibling);var g=window.getSelection();g.removeAllRanges();g.addRange(r)};
       try{navigator.clipboard.writeText(txt).then(done,sel)}catch(_){sel()}}
   });
   document.getElementById('menu-btn').addEventListener('click',function(){var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',String(o))});
